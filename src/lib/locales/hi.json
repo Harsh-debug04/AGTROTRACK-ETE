@@ -1,0 +1,84 @@
+
+{
+  "header": {
+    "home": "होम",
+    "about": "हमारे बारे में",
+    "services": "सेवाएं",
+    "faq": "अक्सर पूछे जाने वाले प्रश्न",
+    "contact": "संपर्क करें"
+  },
+  "home": {
+    "hero": {
+      "title": "सटीक योजना,\nलाभदायक फसल",
+      "subtitle": "हर भारतीय खेत में सटीक योजना लाना। हम बेहतर पैदावार और सुरक्षित कृषि भविष्य के लिए जटिल कृषि विज्ञान को एक सरल, कार्रवाई योग्य गाइड में अनुवाद करते हैं।",
+      "cta": {
+        "start": "अपनी फसल यात्रा शुरू करें",
+        "explore": "एपीआई एक्सप्लोर करें →"
+      }
+    },
+    "whyChooseUs": {
+      "tagline": "हमें क्यों चुनें",
+      "title": "हमारा एग्रोट्रैक क्यों चुनें?",
+      "description": "भ्रमित करने वाले, सामान्य फसल कैलेंडर पर भरोसा करना बंद करें। एग्रोट्रैक आपकी सटीक फसल, बीज की किस्म और बुवाई की तारीख के अनुसार एक स्पष्ट योजना प्रदान करके शोर को कम करता है।",
+      "cards": {
+        "expertise": { "title": "मांग पर विशेषज्ञता", "description": "हमारे ज्ञानकोष तक 24/7 पहुंच" },
+        "precision": { "title": "सटीक इनपुट योजना", "description": "अपनी योजना में डेटा-संचालित सटीकता लाएं।" },
+        "intelligence": { "title": "बीज-विशिष्ट बुद्धिमत्ता", "description": "आपकी बीज किस्म के लिए बनाई गई योजनाएं" },
+        "smartTech": { "title": "स्मार्ट टेक, सरल योजना", "description": "हम आपके लिए जटिल डेटा को सरल बनाते हैं" }
+      }
+    },
+    "services": {
+      "tagline": "हमारी सेवाएं",
+      "title": "व्यापक कृषि समाधान",
+      "description": "रोपण से लेकर कटाई तक, हम आधुनिक कृषि के लिए समाधान प्रदान करते हैं।",
+      "cards": {
+        "calendar": { "title": "स्मार्ट फसल कैलेंडर", "description": "एक एकल, उपयोग में आसान एप्लिकेशन (वेब और ऐप)।" },
+        "api": { "title": "सीडलिंग एपीआई", "description": "उद्यम क्षेत्र की जरूरतों को पूरा करने के लिए शक्तिशाली एपीआई।" }
+      }
+    },
+    "faq": {
+      "tagline": "FAQ", "title": "अक्सर पूछे जाने वाले प्रश्न",
+      "questions": {
+        "q1": { "question": "एग्रोट्रैक क्या है?", "answer": "एग्रोट्रैक एक व्यापक मंच है जो किसानों को सशक्त बनाता है।" }
+      }
+    },
+    "contact": {
+      "tagline": "संपर्क करें", "title": "संपर्क में रहें", "description": "कोई प्रश्न है?",
+      "form": {
+        "name": { "label": "नाम", "placeholder": "आपका नाम" },
+        "email": { "label": "ईमेल", "placeholder": "आपका ईमेल" },
+        "message": { "label": "संदेश", "placeholder": "आपका संदेश" },
+        "submit": "संदेश भेजें"
+      }
+    }
+  },
+  "footer": { "copyright": "© {{year}} एग्रोट्रैक। सर्वाधिकार सुरक्षित।" },
+  "agriwise": {
+    "title": "अपना व्यक्तिगत फसल कैलेंडर बनाएं",
+    "description": "अपनी फसलों के लिए एक कार्यक्रम प्राप्त करने के लिए विवरण भरें।",
+    "form": {
+      "cropName": { "label": "फसल का नाम", "placeholder": "एक फसल चुनें" },
+      "seedVariety": { "label": "बीज की किस्म", "placeholder": "जैसे, सोना मसूरी" },
+      "sowingDate": { "label": "बुवाई की तारीख", "placeholder": "तारीख चुनें" },
+      "landArea": { "label": "भूमि क्षेत्र (एकड़)", "placeholder": "जैसे, 2.5" },
+      "cropStage": { "label": "फसल का चरण", "placeholder": "चरण चुनें" },
+      "submitButton": { "default": "कैलेंडर बनाएं", "loading": "बना रहा है..." }
+    }
+  },
+  "dashboard": {
+    "title": "फसल कैलेंडर: {{cropName}}",
+    "downloadButton": "योजना निर्यात करें",
+    "currentStage": "वर्तमान चरण",
+    "nextTask": "अगला कार्य",
+    "tabs": {
+      "timeline": "समयरेखा", "irrigation": "सिंचाई", "fertilizer": "उर्वरक", "sustainability": "पदचिह्न", "alerts": "अलर्ट", "weather": "मौसम"
+    },
+    "weather": { "title": "मौसम पूर्वानुमान" }
+  },
+  "CROP_NAMES": {
+    "Paddy": "धान", "Maize": "मक्का", "Rice": "चावल", "Wheat": "गेहूं", "Soybean": "सोयाबीन", "Cotton": "कपास", "Sugarcane": "गन्ना", "Potato": "आलू", "Tomato": "टमाटर", "Onion": "प्याज"
+  },
+  "CROP_STAGES": {
+    "Pre_sowing": "बुवाई से पहले", "Sowing": "बुवाई", "Nursery_growth_stage": "नर्सरी विकास", "Pre_transplanting_stage": "प्री-ट्रांसप्लांटिंग", "Transplanting_stage": "प्रत्यारोपण", "Establishment_stage": "स्थापना", "Vegetative_stage": "वानस्पतिक", "Tillering_stage": "टिलरिंग", "Panicle_initiation_stage": "पैनिकल", "Flowering_stage": "फूल आना", "Milking_stage": "दूधिया", "Harvesting_stage": "कटाई", "Post_harvest_stage": "कटाई के बाद"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "farm-placeholder",
+      "description": "A placeholder image of a farm field",
+      "imageUrl": "https://picsum.photos/seed/agriwise/800/600",
+      "imageHint": "farm field"
+    }
+  ]
+}

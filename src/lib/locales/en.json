@@ -1,0 +1,130 @@
+
+{
+  "header": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "faq": "FAQ",
+    "contact": "Contact Us"
+  },
+  "home": {
+    "hero": {
+      "title": "Precision Planning,\nProfitable Harvests",
+      "subtitle": "Bringing precision planning to every Indian farm. We translate complex agricultural science into a simple, actionable guide for better yields and a secure farming future.",
+      "cta": {
+        "start": "Start Your Crop Journey",
+        "explore": "Explore APIs →"
+      }
+    },
+    "whyChooseUs": {
+      "tagline": "Why Choose Us",
+      "title": "Why Choose Our AgroTrack?",
+      "description": "Stop relying on confusing, generic crop calendars. Agrotrack cuts through the noise by delivering a single, clear plan personalized to your exact crop, seed variety, and sowing date. Our simple, interactive timeline tells you precisely when to do what, while real-time weather alerts warn you of potential hazards like heatwaves or unseasonal rain. Make confident decisions, plan your season perfectly, and protect your harvest with a tool you can finally trust.",
+      "cards": {
+        "expertise": {
+          "title": "Expertise on Demand",
+          "description": "Access our knowledge base 24/7"
+        },
+        "precision": {
+          "title": "Precision Input Planning",
+          "description": "Bring data-driven precision to your planning."
+        },
+        "intelligence": {
+          "title": "Seed-Specific Intelligence",
+          "description": "Plans built for your seed variety to unlock its full potential"
+        },
+        "smartTech": {
+          "title": "Smart Tech, Simple Plan",
+          "description": "We turn complex data into a simple action plan for you"
+        }
+      }
+    },
+    "services": {
+      "tagline": "Our Services",
+      "title": "Comprehensive Farming Solutions",
+      "description": "From planting to harvest, we provide end-to-end solutions for modern agriculture.",
+      "cards": {
+        "calendar": {
+          "title": "Smart Crop Calendar",
+          "description": "Our primary platform is a single, easy-to-use application (Web & App) that takes simple inputs (crop, seed variety, sowing date and Location) and generates a comprehensive timeline of stages and activities. This product directly serves individual farmers (B2C) while also providing a ready-to-use solution for agricultural businesses to deploy for their members or clients (B2B).",
+          "feature1": "Serves both B2B & B2C",
+          "feature2": "Simple inputs, comprehensive timeline",
+          "feature3": "Available on Web & Mobile App"
+        },
+        "api": {
+          "title": "Seedling API",
+          "description": "To address the needs of the enterprise sector, we offer a powerful API that allows agritech companies, farming cooperatives, and other businesses to integrate our predictive scheduling logic directly into their existing platforms and services.",
+          "feature1": "Powerful B2B Integration",
+          "feature2": "Integrate scheduling logic",
+          "feature3": "For Agritech, Co-ops, and Enterprise"
+        }
+      }
+    },
+    "faq": {
+      "tagline": "FAQ",
+      "title": "Frequently Asked Questions",
+      "questions": {
+        "q1": {
+          "question": "What is AgroTrack?",
+          "answer": "AgroTrack is a comprehensive platform that empowers farmers with technology, expertise, and eco-friendly solutions for better yields and a sustainable future."
+        },
+        "q2": {
+          "question": "How can AgroTrack help me improve my farm's productivity?",
+          "answer": "AgroTrack provides personalized crop calendars, precision irrigation, pest management, and yield analytics to help you make data-driven decisions and optimize your farm operations."
+        },
+        "q3": {
+          "question": "Is AgroTrack suitable for small-scale farmers?",
+          "answer": "Yes, AgroTrack is designed to be scalable and can be customized to meet the needs of both small-scale and large-scale farmers."
+        }
+      }
+    },
+    "contact": {
+      "tagline": "Contact Us",
+      "title": "Get in Touch",
+      "description": "Have a question or want to work with us? Fill out the form below and we'll get back to you as soon as possible.",
+      "form": {
+        "name": { "label": "Name", "placeholder": "Your Name" },
+        "email": { "label": "Email", "placeholder": "Your Email" },
+        "message": { "label": "Message", "placeholder": "Your Message" },
+        "submit": "Send Message"
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© {{year}} AgroTrack. All rights reserved."
+  },
+  "agriwise": {
+    "title": "Generate Your Personalized Crop Calendar",
+    "description": "Fill in the details below to receive a tailored schedule for your crops.",
+    "form": {
+      "cropName": { "label": "Crop Name", "placeholder": "Select a crop" },
+      "seedVariety": { "label": "Seed Variety", "placeholder": "e.g., Sona Masuri" },
+      "sowingDate": { "label": "Sowing Date", "placeholder": "Pick a date" },
+      "landArea": { "label": "Land Area (Acres)", "placeholder": "e.g., 2.5" },
+      "cropStage": { "label": "Crop Stage", "placeholder": "Select current stage" },
+      "submitButton": { "default": "Generate Crop Calendar", "loading": "Generating Calendar..." }
+    }
+  },
+  "dashboard": {
+    "title": "Crop Calendar: {{cropName}}",
+    "downloadButton": "Export Plan",
+    "currentStage": "Current Stage",
+    "nextTask": "Next Task",
+    "tabs": {
+      "timeline": "Timeline",
+      "irrigation": "Irrigation",
+      "fertilizer": "Fertilizer",
+      "alerts": "Alerts",
+      "weather": "Weather"
+    },
+    "weather": {
+      "title": "Weather Forecast"
+    }
+  },
+  "CROP_NAMES": {
+    "Paddy": "Paddy", "Maize": "Maize", "Rice": "Rice", "Wheat": "Wheat", "Soybean": "Soybean", "Cotton": "Cotton", "Sugarcane": "Sugarcane", "Potato": "Potato", "Tomato": "Tomato", "Onion": "Onion"
+  },
+  "CROP_STAGES": {
+    "Pre_sowing": "Pre-sowing", "Sowing": "Sowing", "Nursery_growth_stage": "Nursery growth stage", "Pre_transplanting_stage": "Pre-transplanting stage", "Transplanting_stage": "Transplanting stage", "Establishment_stage": "Establishment stage", "Vegetative_stage": "Vegetative stage", "Tillering_stage": "Tillering stage", "Panicle_initiation_stage": "Panicle initiation stage", "Flowering_stage": "Flowering stage", "Milking_stage": "Milking stage", "Harvesting_stage": "Harvesting stage", "Post_harvest_stage": "Post harvest stage"
+  }
+}
